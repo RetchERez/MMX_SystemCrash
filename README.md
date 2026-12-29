@@ -81,3 +81,7 @@ Not yet tested on real hardware. Please open an issue if anything looks wrong.
 System Crash by RetchERezzed.
 
 Mega Man X is © Capcom. This is an unofficial fan project, not affiliated with or endorsed by Capcom.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
