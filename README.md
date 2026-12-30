@@ -10,6 +10,12 @@ choose shapes the world you play through.
 
 No new enemies and no new bosses. The original three changes are kept exactly as they were.
 
+<p align="center">
+<img src="screenshots/title.png" alt="Mega Man X: System Crash, picture 1" width="32%">
+<img src="screenshots/stage_select_one_beaten.png" alt="Mega Man X: System Crash, picture 2" width="32%">
+<img src="screenshots/before_after_meltdown.png" alt="Mega Man X: System Crash, picture 3" width="32%">
+</p>
+
 ## The eight stage changes
 
 | Beat | Stage that changes | What happens |
